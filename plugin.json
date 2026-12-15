@@ -1,0 +1,11 @@
+{
+  "name": "codex-delegate",
+  "displayName": "Codex Delegate",
+  "description": "Delegate coding, refactoring, and code review subtasks to the local OpenAI Codex CLI (locked to gpt-6.3-astra medium, standard tier, with ~/.codex/.env proxy) and automatically fall back to Antigravity when Codex hits usage limits.",
+  "version": "0.1.0",
+  "suggestedPrompts": [
+    "Check Codex delegate status and proxy configuration",
+    "Delegate a read-only code review of the current changes to Codex",
+    "Ask Codex to implement this module in a worktree and verify the result"
+  ]
+}
