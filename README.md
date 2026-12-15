@@ -25,12 +25,12 @@ Clone or copy this repository into your Antigravity plugins directory:
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/Exurlee/codex-delegate.git "$env:USERPROFILE\.gemini\config\plugins\codex-delegate"
+git clone https://github.com/Exurlee/agy-codex-delegate.git "$env:USERPROFILE\.gemini\config\plugins\codex-delegate"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/Exurlee/codex-delegate.git ~/.gemini/config/plugins/codex-delegate
+git clone https://github.com/Exurlee/agy-codex-delegate.git ~/.gemini/config/plugins/codex-delegate
 ```
 
 Antigravity discovers the plugin automatically (no config edits needed). Open a new conversation and ask:
